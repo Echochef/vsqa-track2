@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Model files (通常很大)
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+
+# Data files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+data/
+datasets/
+images/
+
+# Logs
+*.log
+logs/
+runs/
+wandb/
+
+# Output files
+output/
+results/
+checkpoints/
+saved_models/
+
+# System files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
